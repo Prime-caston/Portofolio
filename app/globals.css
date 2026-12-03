@@ -24,119 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
-.hero {
+.poster {
   position: relative;
-  isolation: isolate;
-  display: grid;
   min-height: 100svh;
-  align-items: center;
   overflow: hidden;
-  color: #f8f6ff;
-  background:
-    radial-gradient(ellipse at 85% 50%, rgba(145, 49, 157, 0.4), transparent 40%),
-    radial-gradient(ellipse at 10% 10%, rgba(107, 40, 139, 0.35), transparent 34%),
-    #090a2c;
+  background: #090909;
 }
 
-.hero::before {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  left: 0;
-  width: 36%;
-  height: 32%;
-  background: repeating-radial-gradient(
-    ellipse at top left,
-    transparent 0 17px,
-    rgba(204, 91, 226, 0.5) 18px 19px,
-    transparent 20px 29px
-  );
-  content: "";
-}
-
-.hero__grid {
-  position: absolute;
-  z-index: -1;
-  right: -5%;
-  bottom: -3rem;
-  left: -5%;
-  height: 32%;
-  transform: perspective(350px) rotateX(58deg);
-  transform-origin: bottom;
-  opacity: 0.5;
-  background-image:
-    linear-gradient(rgba(185, 65, 215, 0.48) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(185, 65, 215, 0.48) 1px, transparent 1px);
-  background-size: 48px 38px;
-}
-
-.hero__content {
-  display: grid;
-  grid-template-columns: minmax(230px, 0.8fr) minmax(300px, 1.2fr);
-  gap: clamp(28px, 6vw, 90px);
-  align-items: center;
-  width: min(1180px, 100%);
-  margin: 0 auto;
-  padding: 36px clamp(24px, 8vw, 110px);
-}
-
-.hero__portrait {
-  position: relative;
-  height: min(78svh, 720px);
-  min-height: 360px;
-}
-
-.hero__image {
+.poster__image {
   object-fit: contain;
-  object-position: bottom center;
-}
-
-.hero__info h1 {
-  margin: 0 0 clamp(56px, 10vh, 120px);
-  font-size: clamp(2.8rem, 6vw, 5rem);
-  font-weight: 400;
-  letter-spacing: 0.04em;
-}
-
-.hero__stats {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: clamp(1.35rem, 3vw, 2.2rem);
-}
-
-.hero__stats li {
-  display: grid;
-  grid-template-columns: 3ch 1fr;
-  gap: 12px;
-}
-
-@media (max-width: 700px) {
-  .hero__content {
-    grid-template-columns: 1fr;
-    gap: 8px;
-    padding: 26px 24px 48px;
-  }
-
-  .hero__portrait {
-    height: 45svh;
-    min-height: 260px;
-  }
-
-  .hero__info {
-    width: min(100%, 520px);
-    margin: 0 auto;
-  }
-
-  .hero__info h1 {
-    margin-bottom: 28px;
-    text-align: center;
-  }
-
-  .hero__stats {
-    width: max-content;
-    margin: 0 auto;
-  }
 }
