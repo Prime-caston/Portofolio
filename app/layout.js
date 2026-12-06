@@ -22,7 +22,14 @@ const laghino = localFont({
   display: "swap",
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000");
+
 export const metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Kobe Bryant | The Black Mamba",
   description:
     "A tribute to Kobe Bryant, his career, and the Mamba Mentality.",
