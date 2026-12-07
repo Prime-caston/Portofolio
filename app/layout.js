@@ -33,6 +33,24 @@ export const metadata = {
   title: "Kobe Bryant | The Black Mamba",
   description:
     "A tribute to Kobe Bryant, his career, and the Mamba Mentality.",
+  openGraph: {
+    type: "website",
+    title: "Kobe Bryant | The Black Mamba",
+    description:
+      "A tribute to Kobe Bryant, his career, and the Mamba Mentality.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kobe Bryant | The Black Mamba",
+    description:
+      "A tribute to Kobe Bryant, his career, and the Mamba Mentality.",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        alt: "Kobe Bryant in a Lakers-themed tribute graphic",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }) {
